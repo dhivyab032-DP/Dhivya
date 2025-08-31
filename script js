@@ -1,0 +1,15 @@
+// Simple JavaScript for greetings
+document.addEventListener("DOMContentLoaded", () => {
+  const hours = new Date().getHours();
+  let message;
+
+  if (hours < 12) {
+    message = "Good Morning , Welcome to my Portfolio!";
+  } else if (hours < 18) {
+    message = "Good Afternoon , Welcome to my Portfolio!";
+  } else {
+    message = "Good Evening , Welcome to my Portfolio!";
+  }
+
+  alert(message);
+});
